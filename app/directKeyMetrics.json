@@ -1,0 +1,170 @@
+﻿[
+    {
+        "기준연도":  "2024",
+        "지표":  "500㎡ 이상 국내 데이터센터 수",
+        "값":  "165",
+        "단위":  "개소",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2024",
+        "지표":  "민간 데이터센터 비중",
+        "값":  "56",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2024",
+        "지표":  "공공 데이터센터 비중",
+        "값":  "44",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2024",
+        "지표":  "전체 데이터센터 수도권 비중",
+        "값":  "60",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2024",
+        "지표":  "민간 데이터센터 수도권 비중",
+        "값":  "75.3",
+        "단위":  "%",
+        "출처 URL":  "https://www.nkis.re.kr/subject_view1.do?menuNo=103000\u0026otpId=OTP_0000000000017458\u0026otpSeq=0"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "중소형 데이터센터 비중",
+        "값":  "45",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "대형 이상 데이터센터 비중",
+        "값":  "55",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "민간 데이터센터 평균 수전용량",
+        "값":  "17.7",
+        "단위":  "MW",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "공공 데이터센터 평균 수전용량",
+        "값":  "6",
+        "단위":  "MW",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "국내 데이터센터 추정 총 수전용량",
+        "값":  "1913",
+        "단위":  "MW",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "디젤 백업발전기 비중",
+        "값":  "89.5",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "가스터빈 백업발전기 비중",
+        "값":  "5.3",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "백업발전기 평균 연속운전 가능시간",
+        "값":  "31.5",
+        "단위":  "시간",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "납축전지 비중",
+        "값":  "64.9",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "리튬이온 배터리 비중",
+        "값":  "33.1",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "리튬인산철 배터리 비중",
+        "값":  "2",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "공랭 방식 사용 비중",
+        "값":  "60.9",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "수냉 방식 사용 비중",
+        "값":  "25.4",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "외기냉방 사용 비중",
+        "값":  "18.1",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "코로케이션 서비스 제공 비중",
+        "값":  "91.3",
+        "단위":  "%",
+        "출처 URL":  "https://kesis.keei.re.kr/pdfOpenG.es?bid=0001\u0026list_no=105\u0026seq=2"
+    },
+    {
+        "기준연도":  "2000",
+        "지표":  "데이터센터 수 연평균 증가율(2000~2020)",
+        "값":  "5.6",
+        "단위":  "%/년",
+        "출처 URL":  "https://www.nkis.re.kr/subject_view1.do?menuNo=103000\u0026otpId=OTP_0000000000017458\u0026otpSeq=0"
+    },
+    {
+        "기준연도":  "2020",
+        "지표":  "데이터센터 수 연평균 증가율(2020~2024)",
+        "값":  "1",
+        "단위":  "%/년",
+        "출처 URL":  "https://www.nkis.re.kr/subject_view1.do?menuNo=103000\u0026otpId=OTP_0000000000017458\u0026otpSeq=0"
+    },
+    {
+        "기준연도":  "2023",
+        "지표":  "주요 25개 데이터센터 연간 전력소비 범위",
+        "값":  "30",
+        "단위":  "GWh 이하(대부분)",
+        "출처 URL":  "https://www.nkis.re.kr/subject_view1.do?menuNo=103000\u0026otpId=OTP_0000000000017458\u0026otpSeq=0"
+    },
+    {
+        "기준연도":  "2026",
+        "지표":  "공공 500㎡ 이상 운영시설 공개 목록",
+        "값":  "61",
+        "단위":  "개 시설",
+        "출처 URL":  "https://www.data.go.kr/data/15080581/fileData.do"
+    }
+]
